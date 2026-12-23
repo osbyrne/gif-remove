@@ -11,3 +11,5 @@ coverage/
 !.env.*.example
 
 .DS_Store
+.direnv/
+.pre-commit-config.yaml

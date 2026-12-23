@@ -9,6 +9,10 @@
     "build": "bun --bun wxt build",
     "zip": "bun --bun wxt zip",
     "check": "bun --bun tsc --noEmit",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "test": "bun run build && bun scripts/test-browser.mjs",
     "postinstall": "bun --bun wxt prepare"
   },
